@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview — Birthday Host Plan / 生日派對籌備手冊</title>
+<style>
+:root{
+  --paper:#f3eee6;--ink:#1a1714;--muted:#6b6258;--card:#fffdf8;--line:#e4d9c8;
+  --teal:#0e6b63;--teal-d:#0a4f4a;--coral:#c23a2e;
+  --sans:"Noto Sans CJK HK","Noto Sans CJK TC","Noto Sans",ui-sans-serif,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.45}
+@page{
+  size:A4;
+  margin:12mm 12mm 16mm;
+  background:#f3eee6;
+  @bottom-left{
+    content:"Birthday Host Plan  ·  生日派對籌備手冊";
+    font-size:8pt;color:#6b6258;font-family:"Noto Sans CJK HK","Noto Sans",sans-serif;
+  }
+  @bottom-right{
+    content:counter(page) " / " counter(pages);
+    font-size:8pt;color:#6b6258;font-family:"Noto Sans",sans-serif;
+  }
+}
+.toolbar{display:none}
+h1,h2,h3{margin:0 0 .4em;letter-spacing:-.02em;line-height:1.2}
+h1{font-size:28pt;color:var(--ink)}
+h2{font-size:16pt;color:var(--teal-d);border-bottom:2px solid var(--teal);padding-bottom:4px;margin-top:0}
+h3{font-size:11.5pt;color:var(--teal-d)}
+.kicker{color:var(--teal);font-weight:800;letter-spacing:.08em;font-size:9pt;text-transform:uppercase}
+.sub{color:var(--muted);font-size:10pt}
+.mark{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--teal);color:#fff;font-weight:800;font-size:13px;margin-right:8px;vertical-align:middle}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}
+.field{flex:1 1 140px;min-width:120px}
+.field.wide{flex:1 1 100%}
+label{display:block;font-size:8pt;font-weight:700;color:var(--muted);margin-bottom:2px}
+input[type=text],input[type=date],input[type=time],input[type=number],textarea,select{
+  width:100%;font:inherit;font-size:10.5pt;color:var(--ink);background:transparent;
+  border:0;border-bottom:1px solid var(--line);padding:3px 0;border-radius:0;
+}
+textarea{border:1px solid var(--line);border-radius:6px;padding:6px 8px;min-height:52px;resize:vertical;background:var(--card)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--teal);outline-offset:1px}
+table{width:100%;border-collapse:collapse;font-size:9.5pt;margin-top:6px}
+th{text-align:left;font-size:8pt;color:var(--teal-d);border-bottom:2px solid var(--teal);padding:4px 4px}
+td{border-bottom:1px solid var(--line);padding:3px 4px;height:26px;vertical-align:bottom}
+td input{border:0;padding:2px 0;font-size:9.5pt}
+.check{display:block;margin:4px 0 8px}
+.check label{display:flex;align-items:flex-start;gap:6px;font-size:10pt;color:var(--ink);font-weight:600;margin:4px 0;line-height:1.35;break-inside:avoid}
+.check input{accent-color:var(--teal);margin-top:3px;flex:0 0 auto}
+.note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);padding:8px 10px;font-size:9pt;color:var(--muted);margin:8px 0 0;border-radius:0 6px 6px 0}
+.warn{border-left-color:var(--coral)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;break-inside:avoid}
+.footer{display:none}
+.lines{min-height:1.8em;border-bottom:1px solid var(--line)}
+.cover-hero{margin-top:14mm;margin-bottom:12mm}
+.cover-fields{margin-top:14mm}
+ul.plain{margin:6px 0 0;padding-left:1.1em;font-size:10pt}
+ul.plain li{margin:3px 0}
+.tiny{font-size:8.5pt;color:var(--muted)}
+.sheet{break-after:page;padding:0}
+.sheet:last-child{break-after:auto}
+@media screen{
+  html,body{background:#d9d0c3}
+  .toolbar{position:sticky;top:0;z-index:5;background:var(--teal-d);color:#fff;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 16px;font-size:14px}
+  .toolbar button{font:inherit;font-weight:700;border:0;border-radius:8px;padding:8px 12px;cursor:pointer;background:#fff;color:var(--teal-d)}
+  .toolbar .hint{opacity:.9;font-size:13px}
+  .sheet{width:210mm;min-height:297mm;margin:16px auto;background:var(--paper);box-shadow:0 8px 28px rgba(26,23,20,.18);padding:14mm 14mm 18mm;position:relative;break-after:auto}
+  .footer{position:absolute;left:14mm;right:14mm;bottom:8mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--muted)}
+}
+@media print{
+  .toolbar{display:none!important}
+  html,body{background:var(--paper)}
+  .sheet{box-shadow:none;margin:0;width:auto;min-height:0;padding:0;break-after:page}
+  .sheet:last-child{break-after:auto}
+  .footer{display:none}
+  input,textarea,select{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+
+.demo-banner{position:sticky;top:0;z-index:6;background:#c23a2e;color:#fff;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 16px;font-size:14px;font-family:ui-sans-serif,system-ui,"PingFang TC","Noto Sans CJK HK",sans-serif}
+.demo-banner a{color:#fff;font-weight:800;text-decoration:underline}
+.demo-end{width:210mm;margin:16px auto 48px;background:#fffdf8;border:1px solid #e4d9c8;border-radius:16px;padding:22px 24px;box-shadow:0 8px 28px rgba(26,23,20,.12);font-family:ui-sans-serif,system-ui,"PingFang TC","Noto Sans CJK HK",sans-serif;color:#1a1714}
+.demo-end h2{margin:0 0 8px;color:#0a4f4a}
+.demo-end .btn{display:inline-block;border-radius:12px;padding:12px 18px;font-weight:750;text-decoration:none;background:#0e6b63;border:1px solid #0a4f4a;color:#fff;margin-top:12px}
+@media print{
+  .demo-banner,.demo-end,.toolbar{display:none!important}
+  body{display:none!important}
+}
+
+</style>
+</head>
+<body>
+<div class="demo-banner">
+  <strong>Preview / 預覽 — 3 of 10 pages</strong>
+  <span>Print and the remaining pages are in the full pack. 列印與其餘頁面在完整檔中。</span>
+  <a href="https://compassedward.gumroad.com/l/birthdayhostplan">Get the full plan on Gumroad — US$9</a>
+  <a href="index.html" style="font-weight:600">Back to product page / 返回介紹頁</a>
+</div>
+<div class="toolbar">
+  <strong>Birthday Host Plan / 生日派對籌備手冊 — preview</strong>
+  <a href="https://compassedward.gumroad.com/l/birthdayhostplan" style="background:#fff;color:#0a4f4a;font-weight:700;border-radius:8px;padding:8px 12px;text-decoration:none">Get full 10 pages / 購買完整 10 頁</a>
+  <span class="hint">This preview is filled with an example party. Print is locked. 此預覽已填入範例派對。列印已鎖定。</span>
+</div>
+
+<!-- PAGE 1 COVER -->
+<section class="sheet" id="p1">
+  <div class="kicker">For parents &amp; family hosts · 家長／家庭主辦用</div>
+  <div class="cover-hero">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:18px">
+      <span class="mark">BH</span>
+      <span style="font-weight:800;font-size:13pt">Birthday Host Plan</span>
+    </div>
+    <h1>Birthday Host Plan</h1>
+    <h1 style="font-size:26pt;color:var(--teal-d)">生日派對籌備手冊</h1>
+    <p class="sub" style="font-size:12pt;max-width:150mm;margin-top:12px">A bilingual day-of planner for a <span style="white-space:nowrap">child&rsquo;s</span> birthday in Hong Kong — rundown, guests, packing, and venue notes for home, an estate clubhouse, a restaurant, or outdoors.<br><br>雙語當日籌備工具，適用於香港的兒童生日：流程、賓客、物資，以及家中、屋苑會所、餐廳或戶外場地的注意事項。</p>
+  </div>
+  <div class="cover-fields box">
+    <div class="row">
+      <div class="field"><label>Birthday child / 壽星姓名</label><input type="text" name="child" value="Alex Chan / 陳樂兒"></div>
+      <div class="field" style="flex:0 1 80px"><label>Turning / 歲數</label><input type="text" name="age" value="6"></div>
+    </div>
+    <div class="row">
+      <div class="field"><label>Date / 日期</label><input type="date" name="date" value="2026-12-13"></div>
+      <div class="field"><label>Start time / 開始時間</label><input type="time" name="start" value="14:00"></div>
+      <div class="field"><label>End time (incl. cleanup) / 結束（含清理）</label><input type="time" name="end" value="16:30"></div>
+    </div>
+    <div class="row">
+      <div class="field wide"><label>Venue / 場地</label><input type="text" name="venue" placeholder="Home / 屋苑會所 / restaurant / park…" value="Estate clubhouse party room / 屋苑會所派對房（example）"></div>
+    </div>
+  </div>
+  <p class="tiny" style="margin-top:22px">This is a planning worksheet for the family host. It is not a booking service, not a pricing guide, and not a show-planning tool for professional entertainers.<br>這是給家庭主辦人用的籌備表，不是代訂服務、收費指南，也不是職業表演者的流程工具。</p>
+  <div class="footer"><span>Birthday Host Plan · 生日派對籌備手冊</span><span>1 / 10</span></div>
+</section>
+
+<!-- PAGE 2 SNAPSHOT -->
+<section class="sheet" id="p2">
+  <h2>Party snapshot / 派對概要</h2>
+  <div class="grid2">
+    <div class="box">
+      <h3>Hosts / 主辦</h3>
+      <div class="field"><label>Host name &amp; phone / 主辦姓名及電話</label><input type="text" name="host" value="Sam Chan / 陳先生  5555 0000 (example)"></div>
+      <div class="field" style="margin-top:8px"><label>Co-host / 協助者</label><input type="text" name="cohost" value="Auntie May"></div>
+      <div class="field" style="margin-top:8px"><label>Theme (optional) / 主題（可選）</label><input type="text" name="theme" value="Dinosaurs / 恐龍（example）"></div>
+    </div>
+    <div class="box">
+      <h3>Guest numbers / 人數</h3>
+      <div class="row">
+        <div class="field"><label>Children expected / 預計兒童</label><input type="text" name="kids" value="8"></div>
+        <div class="field"><label>Adults expected / 預計成人</label><input type="text" name="adults" value="6"></div>
+      </div>
+      <div class="field" style="margin-top:8px"><label>RSVP by / 請在此日前回覆</label><input type="date" name="rsvpby" value="2026-12-06"></div>
+      <div class="field" style="margin-top:8px"><label>Known allergies / 已知食物敏感</label><input type="text" name="allergies-summary" value="One guest: peanut allergy / 一位賓客花生敏感（example）"></div>
+    </div>
+  </div>
+  <div class="box" style="margin-top:12px">
+    <h3>How to use this pack / 使用方法</h3>
+    <ul class="plain">
+      <li>Fill the pages during the week, then print the day before. Take the venue page and the rundown with you. 一週內先填好，前一天列印，當日帶上場地頁和流程表。</li>
+      <li>Times and lists are starting points. Confirm hours, visitor registration, decoration rules, and open-flame / balloon policy with the venue. 時間和清單只是起點。請向場地確認開放時間、訪客登記、佈置限制，以及明火／汽球規定。</li>
+      <li>English and Traditional Chinese appear together so mixed-language families can share one copy. 中英文並列，方便不同語文的家人共用同一份。</li>
+    </ul>
+  </div>
+  <div class="note warn">Latex balloons, confetti, tape, and birthday-cake candles are often restricted in estate clubhouses and some restaurants. Check with the management office (管理處) or the restaurant before you buy or pack them.<br>乳膠汽球、碎紙、膠紙和生日蠟燭在屋苑會所和部分餐廳常常受限制。購買或攜帶前先向管理處或餐廳確認。</div>
+  <div class="footer"><span>Birthday Host Plan · 生日派對籌備手冊</span><span>2 / 10</span></div>
+</section>
+
+<!-- PAGE 3 RUNDOWN -->
+<section class="sheet" id="p3">
+  <h2>Day-of rundown / 當日流程</h2>
+  <p class="tiny">Write clock times that fit <em>your</em> booking. Leave a row blank if you will not use it. 請按你的檔期填上時鐘時間；用不上的列可留空。</p>
+  <table>
+    <thead>
+      <tr><th style="width:28mm">Time / 時間</th><th style="width:48mm">Block / 環節</th><th>Notes / 備註</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><input type="text" placeholder="—" value="13 Dec morning"></td><td>Day-before prep<br><span class="tiny">前一日準備</span></td><td><input type="text" placeholder="Cake pickup, bags, decorations…"></td></tr>
+      <tr><td><input type="text" value="13:15"></td><td>Arrive &amp; set up<br><span class="tiny">到達、佈置</span></td><td><input type="text" placeholder="Include gate / lift / room access" value="Lift access via management office / 經管理處入閘（example）"></td></tr>
+      <tr><td><input type="text" value="14:00"></td><td>Guest arrival<br><span class="tiny">賓客到達</span></td><td><input type="text"></td></tr>
+      <tr><td><input type="text" value="14:10"></td><td>Welcome / photos<br><span class="tiny">迎接／拍照</span></td><td><input type="text"></td></tr>
+      <tr><td><input type="text" value="14:25"></td><td>Play / activity<br><span class="tiny">遊戲／活動</span></td><td><input type="text"></td></tr>
+      <tr><td><input type="text" value="—"></td><td>Optional booked activity<br><span class="tiny">已預訂活動（如有）</span></td><td><input type="text" placeholder="Name and duration only — not a booking form"></td></tr>
+      <tr><td><input type="text" value="15:00"></td><td>Food<br><span class="tiny">飲食</span></td><td><input type="text"></td></tr>
+      <tr><td><input type="text" value="15:35"></td><td>Cake &amp; birthday song<br><span class="tiny">蛋糕與生日歌</span></td><td><input type="text" placeholder="Confirm candles are allowed" value="Candles confirmed with 管理處（example）"></td></tr>
+      <tr><td><input type="text" value="15:50"></td><td>Presents (optional)<br><span class="tiny">禮物（可選）</span></td><td><input type="text"></td></tr>
+      <tr><td><input type="text" value="16:05"></td><td>Party bags &amp; goodbye<br><span class="tiny">禮物袋與告別</span></td><td><input type="text"></td></tr>
+      <tr><td><input type="text" value="16:15–16:30"></td><td>Cleanup &amp; leave<br><span class="tiny">清理離場</span></td><td><input type="text" placeholder="Clubhouse slots often include a cleanup window" value="Slot includes cleanup window（example）"></td></tr>
+      <tr><td><input type="text" value="built into slot"></td><td>Buffer<br><span class="tiny">緩衝</span></td><td><input type="text"></td></tr>
+    </tbody>
+  </table>
+  <div class="note">Clubhouse and restaurant bookings often charge from the start of access, not from the first guest. Build setup and cleanup into the paid slot.<br>會所和餐廳檔期通常由進場開始計算，不是由第一位賓客到達開始。請把佈置和清理算進已租時段。</div>
+  <div class="footer"><span>Birthday Host Plan · 生日派對籌備手冊</span><span>3 / 10</span></div>
+</section>
+
+<section class="demo-end">
+  <h2>The full pack has 10 pages / 完整檔共 10 頁</h2>
+  <p>This preview shows the cover, the party snapshot, and the day-of rundown, filled with an example party. The paid file also includes the guest/RSVP/allergy list, shopping and packing lists, venue prompt pages (estate clubhouse / 管理處, home, restaurant, outdoors), contacts, and a backup plan — as a PDF and a fillable HTML file.</p>
+  <p>此預覽只顯示封面、派對概要和當日流程，並已填入範例。完整檔另外包括賓客／回覆／敏感名單、購物與出發清單、場地提示（屋苑會所／管理處、家中、餐廳、戶外）、聯絡與後備計劃，提供 PDF 及可填寫 HTML。</p>
+  <p>Times and lists are starting points, not guarantees. 時間和清單只是起點，不是保證。</p>
+  <a class="btn" href="https://compassedward.gumroad.com/l/birthdayhostplan">Get Birthday Host Plan on Gumroad — US$9</a>
+</section>
+<script>
+(function(){
+  const buy = "https://compassedward.gumroad.com/l/birthdayhostplan";
+  window.print = function(){ window.location.href = buy; };
+  window.addEventListener("beforeprint", function(e){
+    if (e && e.preventDefault) e.preventDefault();
+    window.location.href = buy;
+  });
+  document.addEventListener("keydown", function(e){
+    if ((e.ctrlKey || e.metaKey) && (e.key === "p" || e.key === "P")) {
+      e.preventDefault();
+      window.location.href = buy;
+    }
+  });
+})();
+</script>
+</body>
+</html>
