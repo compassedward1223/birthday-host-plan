@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://compassedward1223.github.io/birthday-host-plan/sitemap.xml

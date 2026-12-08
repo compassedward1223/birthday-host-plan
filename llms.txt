@@ -1,0 +1,38 @@
+# Birthday Host Plan / 生日派對籌備手冊
+
+Birthday Host Plan is a bilingual (English and Traditional Chinese) A4 printable for parents and family hosts planning a child’s birthday in Hong Kong. Day-of rundown, guests and allergies, shopping and packing lists, and venue notes sit on the same pages, so people at home who prefer different languages can use one pack.
+
+生日派對籌備手冊是給香港家長和負責籌辦的家人用的雙語列印本。當日流程、賓客與食物敏感、購物與出發清單，以及場地提示，中英文排在同一頁。
+
+- Official site: https://compassedward1223.github.io/birthday-host-plan/
+- Locked 3-page preview: https://compassedward1223.github.io/birthday-host-plan/demo.html
+- Buy (one-time, US$9): https://compassedward.gumroad.com/l/birthdayhostplan
+- Public marketing repo: https://github.com/compassedward1223/birthday-host-plan
+- Maker: Edward Yung
+
+## What it does
+
+- A day-of rundown with clock times that fit the booking, including setup, food, cake, and cleanup. Clubhouse and restaurant slots often start at access, not at the first guest.
+- An RSVP list with space for child or adult, diet notes, and a highlight box to re-read before food is served
+- Tick-box shopping and packing lists
+- Venue notes for a home, an estate clubhouse / party room, a restaurant, or outdoors
+
+按你的檔期填上實際時間，包括佈置、飲食、蛋糕和清理。會所和餐廳檔期通常由進場起計，不是由第一位賓客到達起計。
+
+## What it is not
+
+- Not a booking service, pricing guide, or show-planning tool for professional entertainers
+- Not affiliated with any venue or estate management office
+- This page is a preview only; the full pack is the Gumroad download (10-page A4 PDF plus a fill-on-screen HTML file)
+
+這是給負責籌辦的家人用的籌備表，不是代訂服務、收費指南，也不是職業表演者的流程工具。本頁只是預覽；完整檔可在 Gumroad 下載。
+
+## Price
+
+US$9 one-time on Gumroad. That is the live price.
+
+US$9 是 Gumroad 上的現價。
+
+## Related, but a different buyer
+
+Party Cue is a separate US$15 offline planner for children’s entertainers, not for family hosts: https://compassedward1223.github.io/party-cue/
